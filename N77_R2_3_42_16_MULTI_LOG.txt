@@ -1,0 +1,144 @@
+------스키마
+# N77 versioned runtime log
+# PackageVersion: 23.0.33N-77-R2.3.42.16-B27142855-CCUI-V13-VERSION-DLL-MARKER-TRANSITION-FIX-DEV
+# PluginVersion: 0.4.56-dev
+# InstallMarkerStatus: VALID
+# InstallMarkerPluginVersion: 0.4.56-dev
+# InstallMarkerBuildIdentity: N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV
+# InstallMarkerPluginSha256: cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d
+# OutputFileName: N77_R2_3_42_16_MULTI_LOG.txt
+# Source: G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\LogOutput.log
+# LastWriteTimeUtc: 2026-12-11T04:54:37.0617581Z
+# ExtractedAtUtc: 2026-12-11T04:58:04.0977285Z
+# HeroPositionMatchedRows: 5
+# FallbackTailRows: 0
+# SourceLengthBytes: 8543
+# CandidateLogFilesFound: 2
+# MatchedRows: 8
+
+[Info   :HeroPosition Changcheon UI + Multi] HeroPosition inventory survey loaded (0.4.56-dev).
+[Info   :HeroPosition Changcheon UI + Multi] Runtime build stamp: N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV.
+[Info   :HeroPosition Changcheon UI + Multi] Feature build marker: HERO_POSITION_OWNER_ITEM_XREF_R234213_IMPL; stock trace marker: HERO_POSITION_SOUL_STOCK_LEARN_TRACE_R234214_IMPL; CCUI runtime marker: HERO_POSITION_CCUI_V13_EMBEDDED_RUNTIME_R234215.
+[Info   :HeroPosition Changcheon UI + Multi] Runtime build identity: pluginVersion=0.4.56-dev; buildIdentity=N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV; assemblyFullName=HeroPosition.BepInEx, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; assemblyVersion=1.0.0.0; loadedPath=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\plugins\HeroPosition\HeroPosition.BepInEx.dll; loadedBytes=320512; loadedSha256=cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d; installMarkerPath=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\config\HeroPosition.Install.json; markerPluginVersion=0.4.56-dev; markerBuildIdentity=N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV; markerPluginSha256=cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d; markerVersionMatchesLoaded=True; markerHashMatchesLoaded=True; pluginDllCandidates=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\plugins\HeroPosition\HeroPosition.BepInEx.dll#cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d.
+[Error  :HeroPosition Changcheon UI + Multi] [RuntimeProfile] BLOCKED: INSTALL_MARKER_BUILD_OR_PLUGIN_IDENTITY_MISMATCH. No game methods were patched.
+[InstallIdentity] marker status=VALID; path=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\config\HeroPosition.Install.json; packageVersion=23.0.33N-77-R2.3.42.16-B27142855-CCUI-V13-VERSION-DLL-MARKER-TRANSITION-FIX-DEV; pluginVersion=0.4.56-dev; buildIdentity=N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV; pluginSha256=cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d; installedPluginHashVerified=True.
+[InstallIdentity] pluginCandidate index=0; path=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\plugins\HeroPosition\HeroPosition.BepInEx.dll; bytes=320512; sha256=cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d; versionTokens=0.4.56-dev; buildIdentityTokens=; scanEncodings=ASCII,UTF8,UTF16LE-even,UTF16LE-odd; markerHashMatch=True.
+[InstallIdentity] pluginCandidateCount=1; cappedAt=16.
+[ExtractEvidence] selectedSourceMatches=5; ownerCrossRefRows=0; featureBuildMarkerRows=1; stockPathRows=0; ownerPredicateCandidateRows=0; managerCandidateRows=0; stockReceiptRows=0; managerSnapshotRows=0; source=SELECTED_RAW_LOG_MATCHES_ONLY.
+
+------로그아웃풋
+[Message: Preloader] BepInEx 6.0.0-be.793 - ThreeKingdom (2026-10-18 오전 8:33:14)
+[Message: Preloader] Built from commit dbc82f05b8ea34833de5b6a723eb60dd8398e0b1
+[Info   :   BepInEx] System platform: Windows 10 64-bit
+[Info   :   BepInEx] Process bitness: 64-bit (x64)
+[Info   :   BepInEx] Running under Unity 2021.3.43f1c1
+[Info   :   BepInEx] Runtime version: 6.0.7
+[Info   :   BepInEx] Runtime information: .NET 6.0.7
+[Info   :InteropManager] Detected outdated interop assemblies, will regenerate them now
+[Message:InteropManager] Extracting unity base libraries from G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\unity-libs\2021.3.43.zip
+[Message:InteropManager] Running Cpp2IL to generate dummy assemblies from G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\ThreeKingdom_Data/il2cpp_data/Metadata/global-metadata.dat
+[Info   :    Cpp2IL] [Library] Initializing Metadata...
+[Info   :    Cpp2IL] [Library] Using actual IL2CPP Metadata version 31
+[Info   :    Cpp2IL] [Library] Initialized Metadata in 312ms
+[Info   :    Cpp2IL] [Library] Using binary type Portable Executable (from LibCpp2IL)
+[Info   :    Cpp2IL] [Library] Searching Binary for Required Data...
+[Info   :    Cpp2IL] [Library] Got Binary codereg: 0x185520D30, metareg: 0x18597E420 in 406ms.
+[Info   :    Cpp2IL] [Library] Initializing Binary...
+[Info   :    Cpp2IL] [Library] Initialized Binary in 137ms
+[Info   :    Cpp2IL] [Library] Mapping pointers to Il2CppMethodDefinitions...
+[Info   :    Cpp2IL] [Library] Processed 189311 OK (132ms)
+[Info   :    Cpp2IL] [Program] Creating application model...
+[Info   :    Cpp2IL] [Program] Application model created in 2029.5822ms
+[Info   :InteropManager] Cpp2IL finished in 00:00:10.1428041
+[Info   :InteropManager] Generating interop assemblies
+[Info   :Il2CppInteropGen] Reading assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0072954
+[Info   :Il2CppInteropGen] Reading unity assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:01.6656795
+[Info   :Il2CppInteropGen] Creating rewrite assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0405993
+[Info   :Il2CppInteropGen] Computing renames...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0280847
+[Info   :Il2CppInteropGen] Creating typedefs...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0460374
+[Info   :Il2CppInteropGen] Computing struct blittability...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0134602
+[Info   :Il2CppInteropGen] Filling typedefs...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0975506
+[Info   :Il2CppInteropGen] Filling generic constraints...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0047209
+[Info   :Il2CppInteropGen] Creating members...
+[Info   :Il2CppInteropGen] Done in 00:00:01.1297957
+[Info   :Il2CppInteropGen] Scanning method cross-references...
+[Info   :Il2CppInteropGen] Done in 00:00:02.0109106
+[Info   :Il2CppInteropGen] Finalizing method declarations...
+[Info   :Il2CppInteropGen] Done in 00:00:02.9554133
+[Info   :Il2CppInteropGen] 307 total potentially dead methods
+[Info   :Il2CppInteropGen] Filling method parameters...
+[Info   :Il2CppInteropGen] Done in 00:00:01.1603446
+[Info   :Il2CppInteropGen] Creating static constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:01.1387846
+[Info   :Il2CppInteropGen] Creating value type fields...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0790747
+[Info   :Il2CppInteropGen] Creating enums...
+[Info   :Il2CppInteropGen] Done in 00:00:00.3350162
+[Info   :Il2CppInteropGen] Creating IntPtr constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0361004
+[Info   :Il2CppInteropGen] Creating non-blittable struct constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0419519
+[Info   :Il2CppInteropGen] Creating generic method static constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0389204
+[Info   :Il2CppInteropGen] Creating field accessors...
+[Info   :Il2CppInteropGen] Done in 00:00:01.5551093
+[Info   :Il2CppInteropGen] Filling methods...
+[Info   :Il2CppInteropGen] Done in 00:00:01.3697473
+[Info   :Il2CppInteropGen] Generating implicit conversions...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0200781
+[Info   :Il2CppInteropGen] Implementing awaiters...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0079857
+[Info   :Il2CppInteropGen] Creating properties...
+[Info   :Il2CppInteropGen] Done in 00:00:00.1799016
+[Info   :Il2CppInteropGen] Unstripping types...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0384973
+[Info   :Il2CppInteropGen] Unstripping fields...
+[Info   :Il2CppInteropGen] Restored 420 fields
+[Info   :Il2CppInteropGen] Failed to restore 3 fields
+[Info   :Il2CppInteropGen] Done in 00:00:00.0252898
+[Info   :Il2CppInteropGen] Unstripping methods...
+[Info   :Il2CppInteropGen] Restored 13300 methods
+[Info   :Il2CppInteropGen] Failed to restore 965 methods
+[Info   :Il2CppInteropGen] Done in 00:00:00.5719597
+[Info   :Il2CppInteropGen] Unstripping method bodies...
+[Info   :Il2CppInteropGen] IL unstrip statistics: 7102 successful, 1214 failed
+[Info   :Il2CppInteropGen] Done in 00:00:00.3347791
+[Info   :Il2CppInteropGen] Writing xref cache...
+[Info   :Il2CppInteropGen] Done in 00:00:01.2256909
+[Info   :Il2CppInteropGen] Writing assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:06.8920616
+[Info   :Il2CppInteropGen] Writing method pointer map...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0430480
+[Info   :Il2CppInteropGen] Clearing static data...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0000060
+[Info   :Il2CppInteropGen] Done!
+[Info   :AssemblyPatcher] Loaded 1 patcher type from [GovernorAutoUpdate 0.0.0.0]
+[Info   : Preloader] 1 patcher plugin loaded
+[Info   : Preloader] 1 assemblies discovered
+[Info   :Governor AI Startup Update] Startup update verified: 1.5.52 / 설정1.4.1; ready for this launch.
+[Message:AssemblyPatcher] Executing 0 patch(es)
+[Message:   BepInEx] Chainloader initialized
+[Warning:Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!
+[Info   :Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain
+[Info   :   BepInEx] 4 plugins to load
+[Info   :   BepInEx] Loading [HeroPosition Changcheon UI + Multi 0.4.56-dev]
+[Info   :HeroPosition Changcheon UI + Multi] HeroPosition inventory survey loaded (0.4.56-dev).
+[Info   :HeroPosition Changcheon UI + Multi] Runtime build stamp: N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV.
+[Info   :HeroPosition Changcheon UI + Multi] Feature build marker: HERO_POSITION_OWNER_ITEM_XREF_R234213_IMPL; stock trace marker: HERO_POSITION_SOUL_STOCK_LEARN_TRACE_R234214_IMPL; CCUI runtime marker: HERO_POSITION_CCUI_V13_EMBEDDED_RUNTIME_R234215.
+[Info   :HeroPosition Changcheon UI + Multi] Runtime build identity: pluginVersion=0.4.56-dev; buildIdentity=N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV; assemblyFullName=HeroPosition.BepInEx, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; assemblyVersion=1.0.0.0; loadedPath=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\plugins\HeroPosition\HeroPosition.BepInEx.dll; loadedBytes=320512; loadedSha256=cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d; installMarkerPath=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\config\HeroPosition.Install.json; markerPluginVersion=0.4.56-dev; markerBuildIdentity=N77-R2.3.42.15-B27142855-CCUI-V13-EMBEDDED-RUNTIME-PROFILE-DEV; markerPluginSha256=cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d; markerVersionMatchesLoaded=True; markerHashMatchesLoaded=True; pluginDllCandidates=G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\plugins\HeroPosition\HeroPosition.BepInEx.dll#cc9d42a5fd2105787c0ce4cbebd482d3b041df67efd25cee77fa161b036da62d.
+[Error  :HeroPosition Changcheon UI + Multi] [RuntimeProfile] BLOCKED: INSTALL_MARKER_BUILD_OR_PLUGIN_IDENTITY_MISMATCH. No game methods were patched.
+[Info   :   BepInEx] Loading [Strategic Support 1.5.52]
+[Info   :Il2CppInterop] Registered mono type AIWorkDriver in il2cpp domain
+[Info   :   BepInEx] Loading [Treasury Awards 1.4.5]
+[Info   :   BepInEx] Loading [Heroes Vow convenience F12 settings 1.4.1]
+[Info   :Il2CppInterop] Registered mono type Vow.Settings.SettingsPanel in il2cpp domain
+[Info   :Heroes Vow convenience F12 settings] F12 1.4.1: independent governor, treasury and recruitment settings.
+[Message:   BepInEx] Chainloader startup complete
