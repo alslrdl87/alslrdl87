@@ -1,0 +1,15 @@
+# HeroPosition R2.3.42.87 bulk-delete diagnostic re-extract
+# Source: G:\Program Files (x86)\Steam\steamapps\common\LegendOfHeros\BepInEx\LogOutput.log
+# SourceLastWriteTimeUtc: 2026-12-26T06:35:01.3808878Z
+# SourceLengthBytes: 4348040
+# ExtractedAtUtc: 2026-12-26T07:59:53.1752260Z
+# MatchingRows: 1
+# MultiBulkDeleteRouteRows: 8
+# MultiBulkDeleteDispatchRows: 0
+# MultiBulkDeleteBatchRows: 0
+# BagMyButtonClickRows: 0
+# BagDeleteEntrypointCensusRows: 0
+# BagDragStateReceiptRows: 0
+# Note: reads the existing BepInEx log only; does not launch the game or modify game/plugin files.
+
+: 
